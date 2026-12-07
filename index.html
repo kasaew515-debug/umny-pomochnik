@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Умный помощник — образовательный ИИ</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">✦</div><div><b>Умный помощник</b><small>Образовательный ИИ</small></div></div>
+    <button class="new-chat" id="newChat">＋ Новый диалог</button>
+    <div class="side-title">ИНСТРУМЕНТЫ</div>
+    <div class="side-item"><span>✧</span><div><b>Объяснение тем</b><small>Сложное — простыми словами</small></div></div>
+    <div class="side-item"><span>▤</span><div><b>Краткий конспект</b><small>Только самое важное</small></div></div>
+    <div class="side-item"><span>✓</span><div><b>Проверка знаний</b><small>Викторина по теме</small></div></div>
+    <div class="sidebar-note">ИИ может ошибаться. Проверяй важные сведения по учебнику и надёжным источникам.</div>
+    <div class="online"><i></i> Интерфейс готов</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><span class="mobile-brand">✦ Умный помощник</span><span class="badge">INGENIUM · 2026</span></header>
+    <section class="welcome" id="welcome">
+      <div class="welcome-symbol">✦</div>
+      <p class="eyebrow">ТВОЙ ПОМОЩНИК В ОБУЧЕНИИ</p>
+      <h1>Учиться может быть <em>проще.</em></h1>
+      <p class="intro">Задай вопрос, попроси объяснить тему или проверь свои знания. ИИ поможет разобраться шаг за шагом.</p>
+      <div class="suggestions">
+        <button data-q="Объясни простыми словами, что такое искусственный интеллект.">✧ Что такое искусственный интеллект?</button>
+        <button data-q="Объясни теорему Пифагора и покажи простой пример.">△ Объясни теорему Пифагора</button>
+        <button data-q="Сделай краткий конспект по теме фотосинтез.">▤ Конспект по биологии</button>
+      </div>
+    </section>
+
+    <section class="chat" id="chat" aria-live="polite"></section>
+
+    <section class="composer-wrap">
+      <div class="mode-row">
+        <label for="mode">Режим:</label>
+        <select id="mode">
+          <option value="simple">Простое объяснение</option>
+          <option value="detail">Подробный ответ</option>
+          <option value="summary">Краткий конспект</option>
+          <option value="quiz">Проверка знаний</option>
+        </select>
+        <span class="privacy">🔒 Ключ ИИ хранится на сервере</span>
+      </div>
+      <form class="composer" id="askForm">
+        <textarea id="question" rows="1" maxlength="3000" placeholder="Напиши свой вопрос..." required></textarea>
+        <button id="send" type="submit" aria-label="Отправить">➤</button>
+      </form>
+      <p class="disclaimer">Ответы создаёт искусственный интеллект. Возможны неточности.</p>
+    </section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
